@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# MLflow
+mlruns/
+mlflow.db
+mlflow.db-journal
+
+# Modelos
+*.pkl
+*.joblib
+
+# Datos
+data/raw/
+data/processed/
+
+# Variables de entorno
+.env
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Docker
+*.log
